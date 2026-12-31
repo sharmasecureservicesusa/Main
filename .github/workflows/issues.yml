@@ -1,6 +1,4 @@
-on:
-  issues:
-    types: [ opened, labeled ]
+on: workflow_dispatch
 name: Issues
 jobs:
   issueHandler:
