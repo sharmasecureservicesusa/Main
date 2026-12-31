@@ -1,6 +1,4 @@
-on:
-  pull_request:
-    types: [ opened ]
+on: workflow_dispatch
 name: Pull Requests
 jobs:
   pullRequestHandler:
