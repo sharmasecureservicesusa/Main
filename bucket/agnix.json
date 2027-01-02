@@ -1,5 +1,5 @@
 {
-    "version": "0.69.0",
+    "version": "0.70.0",
     "description": "The missing linter and lsp for AI coding assistants.",
     "homepage": "https://github.com/agent-sh/agnix",
     "license": "Apache-2.0|MIT",
@@ -10,14 +10,14 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/agent-sh/agnix/releases/download/v0.69.0/agnix-x86_64-pc-windows-msvc.zip",
-                "https://github.com/agent-sh/agnix/releases/download/v0.69.0/agnix-lsp-x86_64-pc-windows-msvc.zip",
-                "https://github.com/agent-sh/agnix/releases/download/v0.69.0/agnix-mcp-x86_64-pc-windows-msvc.zip"
+                "https://github.com/agent-sh/agnix/releases/download/v0.70.0/agnix-x86_64-pc-windows-msvc.zip",
+                "https://github.com/agent-sh/agnix/releases/download/v0.70.0/agnix-lsp-x86_64-pc-windows-msvc.zip",
+                "https://github.com/agent-sh/agnix/releases/download/v0.70.0/agnix-mcp-x86_64-pc-windows-msvc.zip"
             ],
             "hash": [
-                "27097dad4cb4a65974daf0aa2d5d1cd2490fa6aa08957f83b4bf6944fccdf264",
-                "d8485d4b8708b4424ff911961141e7dfd7dc31f693dc10df36586db61bebc34e",
-                "5a82cb699df4f581f4d1077bf574b37074bdf59d4b0eb912580573a579b67cca"
+                "a28abe3404cc9f759cc7207fdcb8d8a30fb9b879f5f4006a1625f898e2577ff1",
+                "708e0614391c7972567e501d2338c076ea9513e925bd851007fb71b83e6d174e",
+                "fe65326d3eacf59bddfd11bf7a42dd589a4df1e6a249ad980e18da6732638f99"
             ]
         }
     },
