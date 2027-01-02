@@ -1,23 +1,23 @@
 {
-    "version": "b794",
+    "version": "b795",
     "description": "Command-line tool for creating accurate optical disc dumps.",
     "homepage": "https://github.com/superg/redumper",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/superg/redumper/releases/download/b794/redumper-b794-windows-x64.zip",
-            "hash": "5b35cb7bcec386cd46b403f9feee36244341b699cb0481aa1ead381277a114bc",
-            "extract_dir": "redumper-b794-windows-x64\\bin"
+            "url": "https://github.com/superg/redumper/releases/download/b795/redumper-b795-windows-x64.zip",
+            "hash": "542801951747e349b91b5ab9c76618d1106bb92cf903abb7c127fb0ff674166f",
+            "extract_dir": "redumper-b795-windows-x64\\bin"
         },
         "32bit": {
-            "url": "https://github.com/superg/redumper/releases/download/b794/redumper-b794-windows-x86.zip",
-            "hash": "1d5e2eccd7e52adf43e965a700b2c777c387031374f3929bd911df12ef035d75",
-            "extract_dir": "redumper-b794-windows-x86\\bin"
+            "url": "https://github.com/superg/redumper/releases/download/b795/redumper-b795-windows-x86.zip",
+            "hash": "71b004ac1d998a9de501a8f599d0375cd95112bc2c97a462bd860c65419fc817",
+            "extract_dir": "redumper-b795-windows-x86\\bin"
         },
         "arm64": {
-            "url": "https://github.com/superg/redumper/releases/download/b794/redumper-b794-windows-arm64.zip",
-            "hash": "e5d67274d90b8d50200d0a3ba205050f9cf3c1a2b4b727625924bb5209312b1a",
-            "extract_dir": "redumper-b794-windows-arm64\\bin"
+            "url": "https://github.com/superg/redumper/releases/download/b795/redumper-b795-windows-arm64.zip",
+            "hash": "6a06c64a2cefb85547ed772c6e9b5d4eabf970ecb86ae0ab1f28b5a54ccaf0d3",
+            "extract_dir": "redumper-b795-windows-arm64\\bin"
         }
     },
     "bin": "redumper.exe",
