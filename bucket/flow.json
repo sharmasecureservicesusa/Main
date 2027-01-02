@@ -1,12 +1,12 @@
 {
-    "version": "0.354.0",
+    "version": "0.355.0",
     "description": "A static type checker for JavaScript code",
     "homepage": "https://flow.org/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/meta/flow/releases/download/v0.354.0/flow-win64-v0.354.0.zip",
-            "hash": "f5df0335857be919425bb3aecf514bb6d72eb155bfbea500c7c52099ce79a794"
+            "url": "https://github.com/meta/flow/releases/download/v0.355.0/flow-win64-v0.355.0.zip",
+            "hash": "b88272864daf3c16fe8254fdd137acce3f4bb48bca1fc956a74b2e58bb06832b"
         }
     },
     "extract_dir": "flow",
