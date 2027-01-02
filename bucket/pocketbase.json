@@ -1,16 +1,16 @@
 {
-    "version": "0.44.0",
+    "version": "0.44.1",
     "description": "Open Source realtime backend in 1 file",
     "homepage": "https://pocketbase.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v0.44.0/pocketbase_0.44.0_windows_amd64.zip",
-            "hash": "a0a26dea99819465d0e824a168c093a1f0e89249213304f3d8ab4189dddb4800"
+            "url": "https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v0.44.1/pocketbase_0.44.1_windows_amd64.zip",
+            "hash": "81eef6ab2ad1d0b95f548371652a01320867ea9fd23f384839fcbca61bd58b09"
         },
         "arm64": {
-            "url": "https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v0.44.0/pocketbase_0.44.0_windows_arm64.zip",
-            "hash": "8671653afea50a38eb522d614615b53f3ecf14180b9fee0346b2b2961e00b883"
+            "url": "https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v0.44.1/pocketbase_0.44.1_windows_arm64.zip",
+            "hash": "6ba56306010dc31cf6bbe3a822c6fb16b189477560dbcfbec23c2435ae0eae9a"
         }
     },
     "bin": "pocketbase.exe",
